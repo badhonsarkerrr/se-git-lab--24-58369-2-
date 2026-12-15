@@ -1,0 +1,4 @@
+Card: T-01
+User Story: As a Logistics Officer, I want to add a venue with its name, location, capacity, type, and availability, so that the venue can be considered for an event.
+Acceptance Criteria:
+- A venue record is saved with all required valid details.
