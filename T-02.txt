@@ -1,0 +1,4 @@
+Card: T-02
+User Story: As a Logistics Officer, I want to view all venue records, so that I can check the organization's venue inventory.
+Acceptance Criteria:
+- The system displays the stored venues and their availability.
