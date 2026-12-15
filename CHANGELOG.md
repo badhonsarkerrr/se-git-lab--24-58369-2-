@@ -1,1 +1,2 @@
 - T-01: Added venue creation
+- T-02: Added venue list view
